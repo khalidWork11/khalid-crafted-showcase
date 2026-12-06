@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/kit/BrandIcons";
 import { profile } from "@/content/profile";
 import { GlassCard } from "@/components/kit/GlassCard";
 import { GlowButton } from "@/components/kit/GlowButton";
+import { Hero } from "@/components/sections/Hero";
 import { SectionHeading } from "@/components/kit/SectionHeading";
 import { ComingSoon } from "@/components/kit/ComingSoon";
 
@@ -21,23 +21,9 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main className="min-h-screen bg-background bg-ambient bg-no-repeat">
+      <Hero />
       <div className="mx-auto max-w-6xl px-6 py-24">
-        <header className="flex flex-col items-center text-center">
-        <p className="mb-4 text-sm text-muted-foreground">{profile.location}</p>
-        <h1 className="text-5xl font-bold leading-tight sm:text-7xl">
-          <span className="text-glow-heading">Hi, I'm {profile.name}</span>
-        </h1>
-        <p className="mt-4 text-xl text-muted-foreground sm:text-2xl">{profile.title}</p>
-        <div className="mt-6">{profile.intro ? <p>{profile.intro}</p> : <ComingSoon label="Intro coming soon" />}</div>
-        <div className="mt-10 flex flex-wrap justify-center gap-4">
-          <GlowButton href="#kit">View Projects</GlowButton>
-          <GlowButton variant="outline" href={`mailto:${profile.email}`}>
-            <Mail className="h-4 w-4" aria-hidden="true" /> Contact Me
-          </GlowButton>
-        </div>
-        </header>
-
-        <section id="kit" aria-labelledby="kit-title" className="mt-32">
+        <section id="projects" aria-labelledby="kit-title" className="">
           <SectionHeading eyebrow="Design system" title="Building blocks" id="kit-title" />
           <div className="grid gap-6 md:grid-cols-3">
             <GlassCard glow="purple">

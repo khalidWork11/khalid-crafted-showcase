@@ -32,3 +32,4 @@ use the editor.
 ## Portfolio rules
 - All portfolio text comes from `src/content/profile.ts`; `null` renders "Coming soon". Why: content must stay verified and editable in one place.
 - 3D (three/R3F/drei) loads client-only via lazy import with a static fallback. Why: avoids SSR window errors and protects low-power devices.
+- Shared UI primitives live in `src/components/kit/`; brand logos are inline SVGs in BrandIcons.tsx. Why: lucide-react v1 has no brand icons.

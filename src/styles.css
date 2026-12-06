@@ -78,6 +78,8 @@
   --color-surface: var(--surface);
   --color-glow-purple: var(--glow-purple);
   --color-glow-cyan: var(--glow-cyan);
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 }
 
 /* Dark-only portfolio palette: #08080D bg, #10101A surface, #9333EA purple, #22D3EE cyan */

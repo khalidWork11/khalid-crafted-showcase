@@ -18,7 +18,7 @@ Stack note: the project uses TanStack Start, not the Next.js App Router. It cove
 
 ## Verified content used
 Identity, contacts, education (BUBT, UoPeople, HSC, SSC), ParkEase (role limited to project management and team coordination), 16 skills grouped as Frontend, Backend, Languages and Databases (no ratings), 10 AI tools listed as "tools I use", the Aspire Leadership Programme 2025, and languages.
-Pending: other projects, screenshots, ParkEase repo and demo links. How these show depends on your answer to the open question.
+Pending: other projects, screenshots, ParkEase repo and demo links. These show as clearly labelled "Coming soon" cards until you verify them.
 
 ## Technical details
 - Folders: `src/components/three/*` (Canvas, scene, avatar), `src/components/sections/*`, `src/components/ui/*`, `src/content/profile.ts` (typed, `null` = pending).

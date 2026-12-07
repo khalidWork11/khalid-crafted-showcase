@@ -3,5 +3,6 @@
 - [x] Phase 4: design system (look aligned to programming-hero.com: violet-black, magenta glow, Space Grotesk, cut-corner buttons)
 - [x] Phase 5: 3D hero & avatar
 - [x] Phase 6: portfolio sections
-- [ ] Phase 7: interactions & animations — waits on user approval
-- [ ] Phases 6–9
+- [x] Phase 7: interactions & animations
+- [x] Replace Lovable favicon with own "K" icon
+- [ ] Phases 8–9

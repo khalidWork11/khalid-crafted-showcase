@@ -198,7 +198,7 @@ export function Contact() {
       <Reveal scale={0.96}><GlassCard glow="purple" className="relative overflow-hidden p-10 text-center sm:p-14">
         <div className="absolute inset-0 -z-10 bg-ambient" aria-hidden="true" />
         <p className="mx-auto max-w-xl text-muted-foreground">Have a project or opportunity in mind? Send me an email.</p>
-        <a href={`mailto:${profile.email}`} className="mt-6 inline-block text-2xl font-bold break-all text-glow-heading sm:text-4xl">
+        <a href={`mailto:${profile.email}`} className="mt-6 inline-block text-lg font-bold break-all text-glow-heading sm:text-4xl">
           {profile.email}
         </a>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
